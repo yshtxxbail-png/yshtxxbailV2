@@ -2,7 +2,7 @@
 
 <p align="center">
 
-  <img src="https://ganga--link--ghhzdp9sv8hk.code.run/i/fr42ty55fs.jpg" width="180" alt="yshtxxbailV2"/>
+  <img src="https://files.catbox.moe/j1paxo.jpg" width="180" alt="yshtxxbailV2"/>
 
 </p>
 
